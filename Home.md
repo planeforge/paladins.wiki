@@ -128,7 +128,7 @@ The oldest of all hearths, the Torchbearers trace their lineage back to the foll
 
 **Theory** - the Torchbearers believe The Flame to be as old as time, and the creator of the world. It is The Flame that purged the shadows and brought reality into being, and it is said that one day the world will be set alight by The Flame, and sinners will perish in the conflagration while the just and pious will join the fires of creation as reality is forged anew.
 
-**Paladins** - the only Paladin worthy of aid by the Torchbearers are those who take up arms to execute the will of The Flame. Only those who have slain evil in the name of The Flame may enter the heart of the Torchbearers, where they must recite their tales of heroics so the archivers may immortalise their deeds in the secret vaults of heroes.
+**Paladins** - the only Paladin worthy of aid by the Torchbearers are those who take up arms to execute the will of The Flame. Only those who have slain evil in the name of The Flame deserves the aid of the Torchbearers. To be accepted into Torchbearer safehouses, Paladins must provide the scribes true stories of how they pursued and purged evil as commanded by The Flame. These stories will be cross-checked by trueseers to remove any personal embellishments and clear up any ambiguities in their stories. Liars will be summarily executed by the Amber Knights.
 
 ### Church of Cabalis
 
