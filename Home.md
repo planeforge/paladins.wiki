@@ -1,6 +1,6 @@
 # Paladins - Servents of the Flame
 
-> I have lived through countless ages and seen kingdoms rise and fall. Time matters little to me, for I am eternal; the undying, the one before time and the one that will still be when oblivion comes. Order is born from my wisdom, and only I have authority over what is righteous and what is not. I am The Flame, and you will know me by my glory, or fear me by my absence. I am the fire that warms the world, and the light that keeps the shadows abound. You live to serve my will, and when you die, you shall do so in my name.
+> I have lived through countless ages and seen kingdoms rise and fall. Time matters little to me, for I am eternal; the undying, the one before time and the one that will still be when oblivion comes. Order is born from my wisdom, and only I have authority over what is righteous and what is not. I am The Flame, and you will know me by my glory, or fear me by my absence. I am the fire that warms the world, and the light that keeps the shadows bound. You live to serve my will, and when you die, you shall do so in my name.
 
 > Rise now. Rise from the embers that I bestow upon you, and live for as long as I deem you worthy. With my blessing, mortal, you may now call yourself a paladin.
 
@@ -22,7 +22,7 @@ A Paladin never knows if their actions are moral or not. They do as The Flame co
 
 #### The Cold Torment
 
-Every time a Paladin ignores The Flame, they lose a portion of their soul to The Frost. Over time, they will be rejected by The Flame permanently, and The Frost will take over and supernatural cold will plague their bodies where no physical warmth can alleviate. They must then live with this agony for the rest of their lives, and most choose suicide before their sanity frays from the ever-permeating Frost.
+Every time a Paladin ignores The Flame, they lose a portion of their soul to The Frost. Over time, they will be rejected by The Flame permanently, and The Frost will take over and supernatural cold will plague their bodies which no physical warmth can alleviate. They must then live with this agony for the rest of their lives, and most choose suicide before their sanity frays from the ever-permeating Frost.
 
 ## Callings
 
@@ -78,7 +78,7 @@ Inquisitors exist to judge humans and snuff out their unworthy lives should the 
 
 * **Temporal Shield** - when you are a second away from being dealt critical or fatal injury from a man-made weapon, time slows down to a crawl and you get a chance to evade the grim fate.
 
-* **Kneel Before Me** - when you unleash the divine rage of The Flame, all weak-willed mortal will experience absolute and debilitating terror before your presence.
+* **Kneel Before Me** - when you unleash the divine rage of The Flame, all weak-willed mortals will experience absolute and debilitating terror before your presence.
 
 ### Mageslayer
 
@@ -116,14 +116,19 @@ Immolators are the enforces within the paladin community, fanatically devoted to
 
 ### Sorcerer
 
-## Hearths
+# Hearths
 
-Hearths are communities that are aware of The Flame, and its servants, the Paladins. They exist either to serve the Paladins, or to provide them safe haven so they may commune with The Flame in peace. Hearths are usually run by Paladins, and each have a different interpretation of The Flame (called the Theory), and perception of the Paladins who serve it (called the Kinship).
+Paladins are not the only servants of The Flame. Throughout history followers of The Flame have formed cults, religions and even governments to serve its will, and while these organisations have splintered and waned over the centuries, in the modern world where sin runs rampant, they rise again, with the sole purpose to provide logistical support to Paladins so the holy warriors of The Flame may once again bring divine justice to the world.
+
+These organisations are called **hearths**, and most have vast networks of safe houses and agents all around the world. Every hearth has a different interpretation of what The Flame represents - called the _theory_ - and what paladins ultimately represents - called the _kinship_ - in the grand scheme of things.
 
 ### Torchbearers
 
-* Theory - The Flame is as old as time, a foundation of morality laid down by the ancient men
-* Kinship - Paladins are warriors who give their all in reviving old traditions
+The oldest of all hearths, the Torchbearers trace their lineage back to the followers of Noah. They are keepers of knowledge and wisdom, working tirelessly to preserve history and the deeds of famous paladins in writing, which they keep in secret vaults around the world. The Torchbearers are the only hearths that do not have their own militant order: they are protected by a band of paladins (under the orders of The Flame) call the Amber Knights.
+
+**Theory** - the Torchbearers believe The Flame to be as old as time, and the creator of the world. It is The Flame that purged the shadows and brought reality into being, and it is said that one day the world will be set alight by The Flame, and sinners will perish in the conflagration while the just and pious will join the fires of creation as reality is forged anew.
+
+**Paladins** - the only Paladin worthy of aid by the Torchbearers are those who take up arms to execute the will of The Flame. Only those who have slain evil in the name of The Flame may enter the heart of the Torchbearers, where they must recite their tales of heroics so the archivers may immortalise their deeds in the secret vaults of heroes.
 
 ### Church of Cabalis
 
