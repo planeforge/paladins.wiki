@@ -1,0 +1,141 @@
+# Paladins - Servents of the Flame
+
+> I have lived through countless ages and seen kingdoms rise and fall. Time matters little to me, for I am eternal; the undying, the one before time and the one that will still be when oblivion comes. Order is born from my wisdom, and only I have authority over what is righteous and what is not. I am The Flame, and you will know me by my glory, or fear me by my absence. I am the fire that warms the world, and the light that keeps the shadows abound. You live to serve my will, and when you die, you shall do so in my name.
+
+> Rise now. Rise from the embers that I bestow upon you, and live for as long as I deem you worthy. With my blessing, mortal, you may now call yourself a paladin.
+
+_Paladins - Servants of The Flame_ features the players as righteous paladins in the modern world, heeding the call of _The Flame_ to vanquish the monsters and sinners that The Flame deems filthy.
+
+## Themes
+
+_Paladins - Servants of The Flame_ games usually revolve around three core themes that works together to set a proper mood for the gameplay.
+
+#### Servant or Slave?
+
+A Paladin serves The Flame. Its bidding triggers the Paladin's primal instinct to obey, though it may be resisted with great will. Most Paladins enter the service of The Flame by happenstance, or through heritage. Few choose such a devotion through their own will. 
+
+The question remains then: is a Paladin a willing servant that truly believes in the righteousness of The Flame, or is a Paladin but a captive slave bound to the will of an uncaring god?
+
+#### Compelled Justice
+
+A Paladin never knows if their actions are moral or not. They do as The Flame compels. Sometimes they are placed in situations where their actions come at a great cost to their sanity, and makes them question their morality, and the righteousness of The Flame. To many other Paladins, such doubts are often sneered at as blasphemy. Obey the Flame and trust in its justness, they say. Even when the Flame orders you to slay an innocent child.
+
+#### The Cold Torment
+
+Every time a Paladin ignores The Flame, they lose a portion of their soul to The Frost. Over time, they will be rejected by The Flame permanently, and The Frost will take over and supernatural cold will plague their bodies where no physical warmth can alleviate. They must then live with this agony for the rest of their lives, and most choose suicide before their sanity frays from the ever-permeating Frost.
+
+## Callings
+
+Callings are natural inclinations of a Paladin towards a specific role in the ranks of The Flame's servants. A Paladin can heed multiple Callings, but most only choose 1 or 2 at the maximum, for fear of being unable to fulfil all their obligations. Failing to heed The Flame's orders will result in a Paladin losing a portion of their soul to The Frost.
+
+All paladings get these powers called **Blazings** the moment they are baptized in the glory of The Flame. Every time they defy the commands of The Flame, 1 Blazing is taken away from them.
+
+* **Holy Weapon** - choose a melee weapon, preferably something concealable. When you bellow the name of The Flame and brandish your weapon, it catches on fire that only burns those who have sinned, or creatures of unnatural sorcery (though it does nothing to ethereal beings). If thrown, the weapon returns to your hands after lying idle for 4 seconds. Any being that picks up your weapon and wields it will be confronted with visions of their past crimes, and assaulted with feelings of guilt and remorse, even if they are incapable of feeling those normally.
+
+* **Holy Symbol** - choose a small trinket that you must carry at all times no bigger than the palm of your hand: as long as you have this holy symbol on you, you are able to sense all things unnatural to the world, including ethereal beings. If dropped, you always know where it is no matter how far you are from it, and if destroyed, you will be knocked unconscious for at least an hour, but after you wake up you will need to find a new trinket to turn into a holy symbol, by holding onto it and meditating for at least an hour.
+
+* **Sense Evil** - while evil is pretty subjective, all paladins can sense unnatural and ethereal beings when they exhibit malicious thoughts. This sense allows a paladin to detect any threatening thoughts towards them within 10 meters (11 yards), although they are unable to tell the actual intent: a person with a shallow hatred towards The Flame will feel the same as a werewolf stalking a paladin with the intent to kill. With concentration (at least 3 seconds of focus) the paladin will be able to pinpoint the exact location of the source of malice within 10 meters.
+
+* **Healing Touch** - touch a person that is not a fellow paladin, frostfallen or unnatural being. All diseases, ailments, poisons, toxins, radiation, open wounds and internal bleeding are transferred to you instead, but their effects are magically suspended for at least 6 hours before you feel their full effect. This does not repair annihilated organs, severed limbs (unless sewed back on), neurological damage, or ailments stemming from existing or genetic conditions, and definitely does nothing to cancer (which in the eyes of The Flame is considered normal).
+
+* **Meditative Healing** - when you meditate and conduct a ritual of healing (every paladin has their own personal, unique ritual) in a safe location, after 12 hours of meditation all diseases, ailments, poisons, toxins, radiation, open wounds and internal bleeding are healed, though you may still bear the scars and bruises of those injuries. Severed limbs do not grow back, and destroyed organs are gone forever, and any injuries that the paladin suffered before submitting to The Flame are left untouched.
+
+### Oracle
+
+Oracles are tasked with gathering information on targets and identifying threats that The Flame deems heretical or unnatural. The Flame grants them powerful senses and the ability to tell lies from truth, and limited capability to read minds and emotions.
+
+* **Heat of Sin** - when you touch someone, you can tell how saturated a person is with the residue of sins and decadence by the supernatural cold you feel upon their naked skin.
+
+* **Liar's Bane** - when you focus on a person while they are speaking to you, you can pick up subtle body cues if they are attempting to deceive you in any way.
+
+* **Divine Guidance** - when you pray to The Flame for deliverance, you receive a vision that either warns you of a tragedy about to unfold, or clues to aid in your current quest.
+
+### Banisher
+
+Banishers are experts in dealing with entities beyond the veil: wraiths, ghosts, faes, dream leeches, and such: these are collectively called the Ethereals. The Flame grants them the ability to commune with the Ethereals, and blesses them with the ability to smite the spirits when the need arises.
+
+* **Veiled Communion** - when you light a candle to project your soul into the veil, you gain the ability to detect Outsiders around you, and communicate with them telepathically.
+
+* **True Name** - when you draw your own blood and cast it at an ethereal, you enter a contest of will where should you win, you extract its true name, allowing you to compel it to your bidding.
+
+* **Veil Anchor** - when you chant the name of The Flame and strike at an ethereal, you can force it to turn corporeal for a short moment (up to 10 seconds), exposing it to harm by mortal means.
+ 
+### Doomwarden
+
+Doomwardens specialise in hunting the undead and all unnatural abominations in the world. The Flame grants them immunity to the Forsaken's aura of athropy and disquiet, and grants them the ability to trap what they cannot kill in a pocket dimension to be tormented by the divine wrath of The Flame for an eternity.
+
+* **Turn Undead** - when you strike the ground with your palm all nearby forsaken are cowed with fear. They either flee or are rooted to the ground in terror.
+
+* **Infernal Gate** - when you grab a forsaken with both hands you can teleport the two of you to a pocket dimension where you can then release it and return to the real world, trapping it there forever.
+
+* **Death Bane** - when you strike upon a forsaken with a weapon, it is bathed in golden light for a moment (up to 10 seconds) that impairs its ability to sense the living.
+
+### Inquisitor
+
+Inquisitors exist to judge humans and snuff out their unworthy lives should the need arises. The Flame grants them the power to withstand the weapons of men, and powerful spells to crush the spirit of any mortal who fights back.
+
+* **Scorching Mark** - when you touch a person you can imbue them with a magical mark that only you can see, and until the next dusk you are always aware of the person's location.
+
+* **Temporal Shield** - when you are a second away from being dealt critical or fatal injury from a man-made weapon, time slows down to a crawl and you get a chance to evade the grim fate.
+
+* **Kneel Before Me** - when you unleash the divine rage of The Flame, all weak-willed mortal will experience absolute and debilitating terror before your presence.
+
+### Mageslayer
+
+Mageslayers live to track down and annihilate sorcerers and all those who seek to unmake reality. They are blessed with charms that neutralises the effects of curses and sorceries, and are experts in counterspells: the art of turning one's magic against oneself.
+
+* **Arcane Ward** - when you carve a sigil into the flesh of a fellow paladin (including yourself), you cause the first spell targeted at the paladin to be returned to the caster.
+
+* **Orb of Silence** - when you choose a mage and gaze upon it, as long as you hold your gaze the mage is unable to vocalise anything, thus removing their ability to cast spells.
+
+* **Purifying Glory** - when you are in the presence of a cursed item or person, you can touch them and purge the curse or hex with the radiant fire of The Flame.
+
+### Templar
+
+Templars are those who work with mortals privy to the existence of paladins and the monsters they fight against. Templars maintain relationships with hearths and most have their own informant networks, and The Flame grants them the ability to influence people and win their trust.
+
+* **Read Emotions** - when you talk to a person you can tell how they are feeling, even if they are explicitly trying to hide their emotions.
+
+* **Timeless Song** - when you speak you can summon upon the timeless melodies of creation to add weight to your words. Any mortal hearing them will be mesmerised and charmed by your speech.
+
+* **Trustworthy Presence** - when you enter the presence of a mortal, their first impression of you are always that of a trustworthy person.
+
+## Antagonists
+
+### Ethereals
+
+### Forsaken
+
+### Frostfallen
+
+The frostfallen are paladins who have completely renounced The Flame, and found a way to draw powers from The Frost. They are adepts at circumventing the senses of normal paladins, being able to hide their frostfallen nature in plain sight. Some frostfallens have dedicated themselves to eradicating paladins.
+
+### Immolator
+
+Immolators are the enforces within the paladin community, fanatically devoted to The Flame and always on the look out for those who renounce its divine compulsions. They exude an aura that surpresses paladin powers, and can telekinetically flay a person alive before disintegrating them in a terrible conflagaration as punishment for turning their souls away from The Flame.
+
+### Sorcerer
+
+## Hearths
+
+Hearths are communities that are aware of The Flame, and its servants, the Paladins. They exist either to serve the Paladins, or to provide them safe haven so they may commune with The Flame in peace. Hearths are usually run by Paladins, and each have a different interpretation of The Flame (called the Theory), and perception of the Paladins who serve it (called the Kinship).
+
+### Torchbearers
+
+* Theory - The Flame is as old as time, a foundation of morality laid down by the ancient men
+* Kinship - Paladins are warriors who give their all in reviving old traditions
+
+### Church of Cabalis
+
+* Theory - The Flame is God, and the beginning of the end of days
+* Kinship - Paladins are horsemen of apocalypse and judges of faith
+
+### Hunters Eternal
+
+* Theory - The Flame is a natural distortion caused by the presence of evil
+* Kinship - Paladins are the balancing force that counteracts the distorsion of sinners
+
+### Serenity of the Void
+
+* Theory - The Flame is a sign of a fraying reality
+* Kinship - Paladins are the harbingers of oblivion
