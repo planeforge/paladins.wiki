@@ -56,11 +56,11 @@ Oracles are tasked with gathering information on targets and identifying threats
 
 Banishers are experts in dealing with entities beyond the veil: wraiths, ghosts, faes, dream leeches, and such: these are collectively called the Ethereals. The Flame grants them the ability to commune with the Ethereals, and blesses them with the ability to smite the spirits when the need arises.
 
-* **Veiled Communion** - when you light a candle to project your soul into the veil, you gain the ability to detect Outsiders around you, and communicate with them telepathically.
+* **Veiled Communion** - when you light a candle to project your soul into the veil, you gain the ability to detect Ethereals around you, and communicate with them telepathically.
 
-* **True Name** - when you draw your own blood and cast it at an ethereal, you enter a contest of will where should you win, you extract its true name, allowing you to compel it to your bidding.
+* **True Name** - when you draw your own blood and cast it at an Ethereal, you enter a contest of will where should you win, you extract its true name, allowing you to compel it to your bidding.
 
-* **Veil Anchor** - when you chant the name of The Flame and strike at an ethereal, you can force it to turn corporeal for a short moment (up to 10 seconds), exposing it to harm by mortal means.
+* **Veil Anchor** - when you chant the name of The Flame and strike at an Ethereal, you can force it to turn corporeal for a short moment (up to 10 seconds), exposing it to harm by mortal means.
  
 ### Doomwarden
 
@@ -102,21 +102,33 @@ Templars are those who work with mortals privy to the existence of paladins and 
 
 * **Trustworthy Presence** - when you enter the presence of a mortal, their first impression of you are always that of a trustworthy person.
 
-## Antagonists
+# Antagonists
 
-### Ethereals
+#### Ethereals
 
-### Forsaken
+Ethereals are beings that slipped through the cracks of reality from another world. They are often invisible to the mortal eyes, and most are harmless, preferring to observe this strange new world and maybe play the occasional trick or two on humans. Ethereals are great informants, but they are also highly magical beings, able to manipulate the strands of fate to bring curse or boons upon anybody they fancy.
 
-### Frostfallen
+Ethereals are called by many names throughout history: spirits, elves, gnomes, leprechauns, fey, wraiths, and so forth. They are naturally formless, and must normally manifest into a corporeal object before they can be interacted with.
+
+#### Forsaken
+
+Forsakens are souls rejected from afterlife and forced to live out the rest of eternity bound to a vessel of some kind. Vampires (bound to human corpses), werefolk (bound to animals), golems (bound to machines), and wights (bound to living bodies) all count as Forsakens, and some such as the vampires and golems even have hidden societies where they partake in vile rituals in defiance of The Flame's glory.
+
+Forsakens like to mingle amongst normal humans, though they often exude an aura of disquiet that causes depression in people around them, and accelerates the process of atrophy in objects they touch. Some have even found ways to weaponise these abilities.
+
+#### Frostfallen
 
 The frostfallen are paladins who have completely renounced The Flame, and found a way to draw powers from The Frost. They are adepts at circumventing the senses of normal paladins, being able to hide their frostfallen nature in plain sight. Some frostfallens have dedicated themselves to eradicating paladins.
 
-### Immolator
+#### Immolator
 
-Immolators are the enforces within the paladin community, fanatically devoted to The Flame and always on the look out for those who renounce its divine compulsions. They exude an aura that surpresses paladin powers, and can telekinetically flay a person alive before disintegrating them in a terrible conflagaration as punishment for turning their souls away from The Flame.
+Immolators are mystical enforces within the paladin community, fanatically devoted to policing the conduct of paladins in the modern world. With a touch they can temporarily surppress a paladin's powers, and some are known to feed on a paladin's fuel as punishment for their heresy against The Flame. Most paladins receive jobs from Immolators, which they must complete under the supervision of these zealots.
 
-### Sorcerer
+Immolators are effectively immortal. They do not age, nor do they need any form of sustenance. Few ever do sleep. The Flame provides them everything they need, and even rewards them for punishing paladins who show but the smallest sign of dissent against The Flame.
+
+#### Sorcerer
+
+Sorcerers (not to be confused with Warlocks) refer to any who are born with the innate capability to weave and alter reality.
 
 # Hearths
 
