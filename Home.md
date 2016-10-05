@@ -126,16 +126,19 @@ These organisations are called **hearths**, and most have vast networks of safe 
 
 ### Torchbearers
 
-The oldest of all hearths, the Torchbearers trace their lineage back to the followers of Noah. They are keepers of knowledge and wisdom, working tirelessly to preserve history and the deeds of famous paladins in writing, which they keep in secret vaults around the world. The Torchbearers are the only hearths that do not have their own militant order: they are protected by a band of paladins (under the orders of The Flame) call the Amber Knights.
+The oldest of all hearths, the Torchbearers trace their lineage back to the followers of Noah. They are keepers of knowledge and wisdom, working tirelessly to preserve history and the deeds of famous paladins in writing, which they keep in secret vaults around the world. The Torchbearers are the only hearths that do not have their own militant order: they are protected by a band of paladins (under the orders of The Flame) called the Amber Knights.
 
 **Theory** - the Torchbearers believe The Flame to be as old as time, and the creator of the world. It is The Flame that purged the shadows and brought reality into being, and it is said that one day the world will be set alight by The Flame, and sinners will perish in the conflagration while the just and pious will join the fires of creation as reality is forged anew.
 
-**Paladins** - the only Paladin worthy of aid by the Torchbearers are those who take up arms to execute the will of The Flame. Only those who have slain evil in the name of The Flame deserves the aid of the Torchbearers. To be accepted into Torchbearer safehouses, Paladins must provide the scribes true stories of how they pursued and purged evil as commanded by The Flame. These stories will be cross-checked by trueseers to remove any personal embellishments and clear up any ambiguities in their stories. Liars will be summarily executed by the Amber Knights.
+**Paladins** - the only Paladin worthy of aid by the Torchbearers are those who have good stories to share. To be accepted into Torchbearer safehouses, Paladins must provide the scribes true stories of how they pursued and purged evil as commanded by The Flame. These stories are cross-checked by trueseers to remove embellishments and ambiguities.
 
-### Church of Cabalis
+### Order of the Cursed Sun
 
-* Theory - The Flame is God, and the beginning of the end of days
-* Kinship - Paladins are horsemen of apocalypse and judges of faith
+The Order of the Cursed Sun was formed after the murder of Tony Dutoit, who was a member in the notorious Order of the Solar Temple. After vanquishing the doomsday cult and slaughtering all its members with the help of a small army of paladins, the Order of the Cursed Sun was formed to protect the world from those who would use the name of The Flame for personal gain. Their elite guards are called the Wolf Templars, famous for the surgical annihilation of another doomsday cult, the Heaven's Gate in 1997.
+
+**Theory** - the order sees The Flame as the immutable truth of the universe, and proof that reality is eternal, never to end so long as The Flame burns in the souls of the people. They believe that The Flame must be protected from the ill will of non-believers, and the monsters that undermine The Flame's promise of salvation.
+
+**Paladins** - only Paladins who have devoted their lives to defending the name of The Flame against heretics may receive aid from the order. The Wolf Templars often journey with paladins to witness their crusade against the unbelievers, and judge their faith and worthiness.
 
 ### Hunters Eternal
 
