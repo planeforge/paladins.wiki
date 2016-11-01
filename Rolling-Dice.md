@@ -8,11 +8,9 @@ There are 3 kinds of dice rolls: Action Rolls, Reaction Rolls, and Open Rolls.
 
 An action roll is called when a player initiates an action against a target in the scene. This includes striking at an enemy, kicking open a door, negotiating passage with a vigilant guard, or manipulating a high clanner into doing them a favour.
 
-First, determine the threat rating based on the situation (more on this later). This is either 2 (easy), 4 (normal) or 6 (hard). Then choose a method based on how the player described their approach, and work with the player to decide what edge can be used to bolster their rolls, if applicable.
+In an action roll, you roll up to 8 dice against a threat rating of 2 (easy), 4 (normal) or 6 (hard). The number of dice you roll is equal to a method's rating (appropriate to your approach) plus an edge's rating (that is applicable to the situation).
 
-Next, assemble the dice pool equal to the player's method rating + edge rating. This should give the player between 1 and 8 dice. Have the player roll the dice together, then count the number of dice that rolled 4 or higher as _hits_; and the rest as _misses_.
-
-If the player rolled no hits, that's a _failure_. If the number of hits are equal or lower than the threat rating, that's an _exchange_. If the number of hits exceed the threat rating, that's a _triumph_.
+Roll all dice together. Those that rolled 4 or more are _hits_; the rest are _misses_. If there are no hits, it's a _failure_. If the number of hits are equal or lower than the threat rating, it's an _exchange_. If the number of hits exceed the threat rating, it's a _triumph_.
 
 **Failure** - on a failure, the action fails and the player suffers the consequences. Whatever that can go wrong, does go wrong. This usually ends up as a setback to the cohort's progress in the story, complicating the situation and can sometimes stonewall them completely in a quest.
 
