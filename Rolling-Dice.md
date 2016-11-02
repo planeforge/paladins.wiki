@@ -43,3 +43,5 @@ When you engage a foe in deadly melee, shoot at a distant target, fight into a m
 ### Social intrigue
 
 ### Unleashing sorcery
+
+> In most RPGs you have _passive checks_, where you roll dice to see if you manage to detect a danger before it happens, or notice things out of place without actively searching for it. In this game, there are no passive checks: you must either be actively looking for it, or you automatically fail at noticing it. 
