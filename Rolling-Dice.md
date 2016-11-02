@@ -16,7 +16,11 @@ Roll dice when you initiate an action against a target in the scene or react to 
 
 **Triumph** - on a triumph, you succeed with no negative consequences. Usually this also means you get some form of bonus moving forward, or you get more than expected.
 
-## Attaining information
+## Action Types
+
+There are in general 6 basic actions you can perform that leads to a dice roll. They are: attaining information, conducting combat, manipulating objects, overcoming perils, social intrigue, and unleashing sorcery.
+
+### Attaining information
 
 When you actively seek to figure out a person without engaging it in conversation, find hidden details in a place or object, or try to piece together available information to deduce a conclusion, pick a method best describing your approach and determine threat rating based on how hard it is to acquire the information. The more hidden or obscure the target is, the higher the threat rating.
 
@@ -24,7 +28,7 @@ When you actively seek to figure out a person without engaging it in conversatio
 * _On an exchange_, you find 3 interesting facts about it, of which 1 of them is a lie or misintepretation
 * _On a triumph_, you find 3 intersting facts about it, all of which are truths
 
-## Conducting combat
+### Conducting combat
 
 When you engage a foe in deadly melee, shoot at a distant target, fight into a mob, or defend yourself (parry or dodge) from an attack, pick a method best describing your approach and determine threat rating based on the lethality of the situation, or the difficulty of you successfully landing a shot (in the case of a ranged attack). The stronger the opponent, or the harder the shot, the higher the threat rating
 
@@ -32,10 +36,10 @@ When you engage a foe in deadly melee, shoot at a distant target, fight into a m
 * _On an exchange_, you deal damage equal to your edge rating, and take damage equal to the threat rating (for melee) or forced into melee range (for ranged)
 * _On a triumph_, you deal damage equal to your edge rating + total hits
 
-## Manipulating ojects
+### Manipulating ojects
 
-## Overcoming perils
+### Overcoming perils
 
-## Social intrigue
+### Social intrigue
 
-## Unleashing sorcery
+### Unleashing sorcery
