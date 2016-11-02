@@ -36,12 +36,16 @@ When you engage a foe in deadly melee, shoot at a distant target, fight into a m
 * _On an exchange_, you deal damage equal to your edge rating, and take damage equal to the threat rating (for melee) or forced into melee range (for ranged)
 * _On a triumph_, you deal damage equal to your edge rating + total hits
 
-### Manipulating ojects
+### Manipulating objects
+
+When you attempt to operate complex machinery, ride animals or drive vehicles, pick a method best describing your approach and determine threat rating based on the complexity (if inanimate) or compliancy (if animate) of the thing you're trying to use. The tougher the task, or the more specialised the skills required to operate it, the higher the threat rating.
 
 ### Overcoming perils
 
 ### Social intrigue
 
 ### Unleashing sorcery
+
+When you open your senses and tap into the infernal energies of the Breach to break the laws of reality, pick a method best describing 
 
 > In most RPGs you have _passive checks_, where you roll dice to see if you manage to detect a danger before it happens, or notice things out of place without actively searching for it. In this game, there are no passive checks: you must either be actively looking for it, or you automatically fail at noticing it. 
