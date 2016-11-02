@@ -20,9 +20,9 @@ Roll dice when you initiate an action against a target in the scene or react to 
 
 When you actively seek to figure out a person without engaging it in conversation, find hidden details in a place or object, or try to piece together available information to deduce a conclusion, pick a method best describing your approach and determine threat rating based on how hard it is to acquire the information. The more hidden or obscure the target is, the higher the threat rating.
 
-* On a failure, if time is of the essence, you waste it all and put your allies in danger. Otherwise, you find nothing of value.
-* On an exchange, if time is of the essence, you eventually find something interesting after a long while, or the information you receive have truths mixed with lies. 
-* On a triumph, a flash of inspiration grants you unique insight and you instantly figure it out.
+* _On a failure_, you waste time you can't afford only to find nothing of value
+* _On an exchange_, you find 3 interesting facts about it, of which 1 of them is a lie or misintepretation
+* _On a triumph_, you find 3 intersting facts about it, all of which are truths
 
 ## Conducting combat
 
