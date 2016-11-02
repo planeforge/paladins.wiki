@@ -1,28 +1,35 @@
 # Rolling Dice
 
-Call for a dice roll when a player does something that either has a reasonable chance of failure, or when it is dramatically appropriate in the story. Remember, you play to find out what happens to the story, and rolling dice is a great and organic way to throw some unpredictability (and tension) into the pot.
+Roll dice when you initiate an action against a target in the scene or react to the actions of a NPC or item targeted at you. Describe what you do and follow these steps:
 
-There are 3 kinds of dice rolls: Action Rolls, Reaction Rolls, and Open Rolls.
+1. Narrator determines the threat rating: 2 (easy), 4 (normal) or 6 (hard)
+2. Narrator determines the method best describing your approach
+3. You decide which edge can be used to give you an advantage in the situation
+4. Roll dice equal to method + edge rating. Dice rolling 4 and above are _hits_, the rest are _misses_
+5. If no hits are rolled, its a _failure_
+6. If total hits are equal or lower than threat rating, its an _exchange_
+7. If total hits are more than threat rating, its a _triumph_
 
-## Action Rolls
+**Failure** - on a failure, the action fails and you don't get what you ask for, and are put in a worse position than you started out on.
 
-An action roll is called when a player initiates an action against a target in the scene. This includes striking at an enemy, kicking open a door, negotiating passage with a vigilant guard, or manipulating a high clanner into doing them a favour.
+**Exchange** - on an exchange, you succeed at a price. You get what you want, but the Narrator will give you a hard bargain: either lose something you care about, or put an ally in a tough spot.
 
-In an action roll, you roll up to 8 dice against a threat rating of 2 (easy), 4 (normal) or 6 (hard). The number of dice you roll is equal to a method's rating (appropriate to your approach) plus an edge's rating (that is applicable to the situation).
+**Triumph** - on a triumph, you succeed with no negative consequences. Usually this also means you get some form of bonus moving forward, or you get more than expected.
 
-Roll all dice together. Those that rolled 4 or more are _hits_; the rest are _misses_. If there are no hits, it's a _failure_. If the number of hits are equal or lower than the threat rating, it's an _exchange_. If the number of hits exceed the threat rating, it's a _triumph_.
+## Attaining information
 
-**Failure** - on a failure, the action fails and the player suffers the consequences. Whatever that can go wrong, does go wrong. This usually ends up as a setback to the cohort's progress in the story, complicating the situation and can sometimes stonewall them completely in a quest.
+When you actively seek to figure out a person without engaging it in conversation, find hidden details in a place or object, or try to piece together available information to deduce a conclusion, pick a method best describing your approach and determine threat rating based on how hard it is to acquire the information. The more hidden or obscure the target is, the higher the threat rating.
 
-**Exchange** - on an exchange, the action succeeds at a price. Allow the player to get what they want, but also take away something they care about. Exchanges are the most common result, and the best kind when it comes to developing great stories. In the grim world of apathy and decadence, every step to success leaves a corpse behind.
+* On a failure, if time is of the essence, you waste it all and put your allies in danger. Otherwise, you find nothing of value.
+* On an exchange, if time is of the essence, you eventually find something interesting after a long while, or the information you receive have truths mixed with lies. 
+* On a triumph, a flash of inspiration grants you unique insight and you instantly figure it out.
 
-**Triumph** - on a triumph, the action succeeds. Give the player what they want and maybe some more. Better yet, for players who have a flair of improvisation and storytelling, ask them to describe how it goes down. Triumphs are rare and resembles complete victories over the opposition, so make them count!
+## Conducting combat
 
-## Reaction Rolls
+## Manipulating ojects
 
-A reaction roll happens when a player must react to something in the scene.
+## Overcoming perils
 
-## Open Rolls
+## Social intrigue
 
-An open roll is a dice roll to find out how much 
-
+## Unleashing sorcery
