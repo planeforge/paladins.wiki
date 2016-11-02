@@ -26,6 +26,12 @@ When you actively seek to figure out a person without engaging it in conversatio
 
 ## Conducting combat
 
+When you engage a foe in deadly melee, shoot at a distant target, fight into a mob, or defend yourself (parry or dodge) from an attack, pick a method best describing your approach and determine threat rating based on the lethality of the situation, or the difficulty of you successfully landing a shot (in the case of a ranged attack). The stronger the opponent, or the harder the shot, the higher the threat rating
+
+* _On a failure_, you are forced into melee range (for ranged) or put your allies into further danger (for melee), and take damage equal to total misses + the threat rating
+* _On an exchange_, you deal damage equal to your edge rating, and take damage equal to the threat rating (for melee) or forced into melee range (for ranged)
+* _On a triumph_, you deal damage equal to your edge rating + total hits
+
 ## Manipulating ojects
 
 ## Overcoming perils
