@@ -20,13 +20,10 @@ Zeal is a double edged sword. The more zeal you have, the stronger the effects o
 
 These effects happen immediately _after_ you invoke a blazing:
 
-| Zeal Level | Dice Penalty | Extra |
-|-|-|-|
-| 0 | 0 | - |
-| 1 | 0 | Supernatural creatures sense your presence within 10 meters |
-| 2 | -1 die | - |
-| 3 | -1 die | Electrical equipment randomly fails around you |
-| 4 | -2 dice | - |
-| 5 | -2 dice | Roll 1 die: on a 1, apotheosis happens |
-| 6 | -3 dice | Roll 1 die: on a 1 or 2, apotheosis happens |
-| 7 | -4 dice | Roll 1 die: on a 1, 2 or 3, apotheosis happens |
+* 1 zeal - -1 die on action rolls
+* 2 zeal - -1 die on action rolls
+* 3 zeal - -2 dice on action rolls
+* 4 zeal - -2 dice on action rolls
+* 5 zeal - -3 dice on action rolls, and make an apotheosis check
+* 6 zeal - -3 dice on action rolls, and make an apotheosis check
+* 7 zeal - -4 dice on action rolls, and make an apotheosis check
