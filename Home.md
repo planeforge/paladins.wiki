@@ -50,24 +50,6 @@ There are only a few rules that you need to learn in order to play the game as a
 * [[Equipment and assets]]
 * [[Hearths and politics]]
 
-## Callings
-
-Callings are natural inclinations of a Paladin towards a specific role in the ranks of The Flame's servants. A Paladin can heed multiple Callings, but most only choose 1 or 2 at the maximum, for fear of being unable to fulfil all their obligations. Failing to heed The Flame's orders will result in a Paladin losing a portion of their soul to The Frost.
-
-All paladings get these powers called **Blazings** the moment they are baptized in the glory of The Flame. Each time they defy The Flame, 1 Blazing is taken away from them. Once they lose all blazings, the Frost sets in.
-
-* **Holy Weapon** - choose a melee weapon, preferably something concealable. When you bellow the name of The Flame and brandish your weapon, it catches on fire that only burns those who have sinned, or creatures of unnatural sorcery (though it does nothing to ethereal beings). If thrown, the weapon returns to your hands after lying idle for 4 seconds. Any being that picks up your weapon and wields it will be confronted with visions of their past crimes, and assaulted with feelings of guilt and remorse, even if they are incapable of feeling those normally.
-
-* **Holy Symbol** - choose a small trinket that you must carry at all times no bigger than the palm of your hand: as long as you have this holy symbol on you, you are able to sense all things unnatural to the world, including ethereal beings. If dropped, you always know where it is no matter how far you are from it, and if destroyed, you will be knocked unconscious for at least an hour, but after you wake up you will need to find a new trinket to turn into a holy symbol, by holding onto it and meditating for at least an hour.
-
-* **Sense Evil** - while evil is pretty subjective, all paladins can sense unnatural and ethereal beings when they exhibit malicious thoughts. This sense allows a paladin to detect any threatening thoughts towards them within 10 meters (11 yards), although they are unable to tell the actual intent: a person with a shallow hatred towards The Flame will feel the same as a werewolf stalking a paladin with the intent to kill. With concentration (at least 3 seconds of focus) the paladin will be able to pinpoint the exact location of the source of malice within 10 meters.
-
-* **Healing Touch** - touch a person that is not a fellow paladin, frostfallen or unnatural being. All diseases, ailments, poisons, toxins, radiation, open wounds and internal bleeding are transferred to you instead, but their effects are magically suspended for at least 6 hours before you feel their full effect. This does not repair annihilated organs, severed limbs (unless sewed back on), neurological damage, or ailments stemming from existing or genetic conditions, and definitely does nothing to cancer (which in the eyes of The Flame is considered normal).
-
-* **Meditative Healing** - when you meditate and conduct a ritual of healing (every paladin has their own personal, unique ritual) in a safe location, after 12 hours of meditation all diseases, ailments, poisons, toxins, radiation, open wounds and internal bleeding are healed, though you may still bear the scars and bruises of those injuries. Severed limbs do not grow back, and destroyed organs are gone forever, and any injuries that the paladin suffered before submitting to The Flame are left untouched.
-
-> Blazing mechanics: when you use a blazing, decide how much fuel you spend. Each fuel adds 1 die to your dice pool. Your final dice pool is equal to the amount of fuel you spent + the blazing's rating (from 1 to 4). Dice rolls function as normal, except that any die that rolled 1s add 1 to your Apotheosis counter. Once your Apotheosis counter exceeds its threshold, you die and explode in a supernova incinerating everything within 1 mile, and tearing a hole through reality in the epicenter of the blast, fusing your soul with that of a demon that slipped through the crack. In your place, a Frozen One rises to terrorise the world.
-
 ### Oracle
 
 Oracles are tasked with gathering information on targets and identifying threats that The Flame deems heretical or unnatural. The Flame grants them powerful senses and the ability to tell lies from truth, and limited capability to read minds and emotions.
