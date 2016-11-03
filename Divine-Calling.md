@@ -2,6 +2,8 @@
 
 Divine callings are packages of special powers that you receive from The Flame that bolsters your ability to deal with a specific type of threat.
 
+> **Callings**
+> 
 > * [Oracle](#oracle)
 > * [Banisher](#banisher)
 > * [Doomwarden](#doomwarden)
