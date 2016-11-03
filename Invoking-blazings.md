@@ -39,20 +39,27 @@ You can invoke basic blazings without rolling dice: you automatically succeed (e
 
 ### Ailment Transfer
 
+Touch a mortal that is not a fellow paladin, frostfallen or unnatural being. All diseases, ailments, poisons, toxins, radiation, open wounds and internal bleeding are transferred to you instead, but their effects are magically suspended for 6 hours before you feel their full effect. This does not repair annihilated organs, severed limbs (unless sewed back on), neurological damage, or ailments stemming from existing or genetic conditions, and definitely does nothing to cancer (which in the eyes of The Flame is considered normal).
+
+* When you invoke ailment transfer, touch a person and transfer its wounds to you
+* The effects of the ailments are suspended until the next interlude
+
 ### Holy Weapon
 
 Choose a melee weapon. When you bellow the name of The Flame and brandish your weapon, it catches on fire that only burns those who have sinned, or creatures of unnatural sorcery (though it does nothing to ethereal beings). If thrown, the weapon returns to your hands after lying idle for 4 seconds. Any being that touches your weapon will be confronted with visions of their past crimes, and assaulted with feelings of guilt and remorse, even if they are incapable of such contemplations.
 
-* When you invoke holy weapon, it stays enchanted until you dispel it.
-* When you deal damage with the weapon, it pierces armour (magical armour still blocks it).
+* When you invoke holy weapon, it stays enchanted until you dispel it
+* When you deal damage with the weapon, it pierces armour (except magical armour)
 * When you strike a supernatural being, deal extra damage equal to your current zeal
 
 ### Meditative Healing
+
+
 
 ### Sense Evil
 
 While evil is pretty subjective, all paladins can sense unnatural and ethereal beings when they exhibit malicious thoughts. This sense allows a paladin to detect any threatening thoughts towards them within 10 meters (11 yards), although they are unable to tell the actual intent: a person with a shallow hatred towards The Flame will feel the same as a werewolf stalking a paladin with the intent to kill. With concentration (at least 3 seconds of focus) the paladin will be able to pinpoint the exact location of the source of malice within 10 meters.
 
-* When you invoke sense evil, you enter a trance until you dispel it.
+* When you invoke sense evil, you enter a trance until you dispel it
 * You detect any being within 10 meters displaying malicious thought towards you (just you)
 * You can spend an extra 60 seconds to pinpoint the exact location of the beings
