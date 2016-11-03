@@ -4,6 +4,10 @@ Divine callings are packages of special powers that you receive from The Flame t
 
 > * [Oracle](#oracle)
 > * [Banisher](#banisher)
+> * [Doomwarden](#doomwarden)
+> * [Inquisitor](#inquisitor)
+> * [Mageslayer](#mageslayer)
+> * [Templar](#templar)
 
 ### Oracle
 
