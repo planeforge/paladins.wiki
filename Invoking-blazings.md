@@ -18,7 +18,7 @@ Your base dice pool is equal to your blazing's rating. Decide how much zeal you 
 
 Every Paladin has a stat called **Zeal** that starts at 0 and maxes out at 6. You can voluntarily increase your zeal when invoking blazings to get extra dice, and you lose zeal when you roll triumphs. On every interlude, you lose 1 zeal automatically.
 
-Zeal is a double edged sword. The more zeal you have, the stronger the effects of your blazings, and the harder it is for you to perform normal, mortal tasks. When your zeal reaches a certain threshold, your presence alone distorts reality, and at its maximum level you stand a very good chance of spontaneous implosion, tearing a hole in the fabrics of reality in a process called Apotheosis.
+Zeal is a double edged sword. The more zeal you have, the stronger the effects of your blazings, and the harder it is for you to perform normal, mortal tasks. When your zeal reaches a certain threshold, you stand a very good chance of spontaneous implosion, tearing a hole in the fabrics of reality in a process called Apotheosis.
 
 These effects happen immediately _after_ you invoke a blazing:
 
@@ -35,3 +35,16 @@ To make an apotheosis check, roll 1 die. If it is lower than your zeal, boom, yo
 
 ## Basic Blazings
 
+### Ailment Transfer
+
+### Holy Weapon
+
+Choose a melee weapon. When you bellow the name of The Flame and brandish your weapon, it catches on fire that only burns those who have sinned, or creatures of unnatural sorcery (though it does nothing to ethereal beings). If thrown, the weapon returns to your hands after lying idle for 4 seconds. Any being that touches your weapon will be confronted with visions of their past crimes, and assaulted with feelings of guilt and remorse, even if they are incapable of such contemplations.
+
+After invoking this blazing, the weapon stays enchanted until you dispell it. When you deal damage with this weapon, it automatically pierces any armour of mortal origins. Enchanted or cursed armour functions as normal. In addition, if the target is a supernatural being, it takes additional damage equal to your current zeal level.
+
+### Holy Symbol
+
+### Meditative Healing
+
+### Sense Evil
