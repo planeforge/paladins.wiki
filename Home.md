@@ -1,28 +1,54 @@
 # Paladins - Servents of the Flame
 
-> I have lived through countless ages and seen kingdoms rise and fall. Time matters little to me, for I am eternal; the undying, the one before time and the one that will still be when oblivion comes. Order is born from my wisdom, and only I have authority over what is righteous and what is not. I am The Flame, and you will know me by my glory, or fear me by my absence. I am the fire that warms the world, and the light that keeps the shadows bound. You live to serve my will, and when you die, you shall do so in my name.
+> I have lived through countless ages and seen kingdoms rise and fall. Time matters little to me, for I am eternal; the undying, the one before time and the one that remains when oblivion comes. Order is born from my wisdom, and only I have authority over what is righteous and what is not. I am The Flame, and you will worship my glory and fear my absence. I am the fire that warms the world; I am the light that keeps the shadows bound. You live to serve my will, and when you die, you shall do so in my name.
 
-> Rise now. Rise from the embers that I bestow upon you, and live for as long as I deem you worthy. With my blessing, mortal, you may now call yourself a paladin.
+> Rise now and live for as long as I deem you worthy. You may now call yourself a paladin.
 
-_Paladins - Servants of The Flame_ features the players as righteous paladins in the modern world, heeding the call of _The Flame_ to vanquish the monsters and sinners that The Flame deems filthy.
+In _Paladins - Servants of The Flame_, you play righteous paladins in the modern world, heeding the call of _The Flame_ to vanquish the evils that plague reality and pervert the divine laws.
 
 ## Themes
 
-_Paladins - Servants of The Flame_ games usually revolve around three core themes that works together to set a proper mood for the gameplay.
+Three core themes drive every _Paladin - Servants of The Flame_ games.
 
 #### Servant or Slave?
 
-A Paladin serves The Flame. Its bidding triggers the Paladin's primal instinct to obey, though it may be resisted with great will. Most Paladins enter the service of The Flame by happenstance, or through heritage. Few choose such a devotion through their own will. 
+You are a servant of The Flame. Some paladins obey its demands out of loyalty and devotion, while others obey it out of fear. Most Paladins enter the service of The Flame by happenstance or heritage; few ever choose such a life on their own will.
 
 The question remains then: is a Paladin a willing servant that truly believes in the righteousness of The Flame, or is a Paladin but a captive slave bound to the will of an uncaring god?
 
 #### Compelled Justice
 
-A Paladin never knows if their actions are moral or not. They do as The Flame compels. Sometimes they are placed in situations where their actions come at a great cost to their sanity, and makes them question their morality, and the righteousness of The Flame. To many other Paladins, such doubts are often sneered at as blasphemy. Obey the Flame and trust in its justness, they say. Even when the Flame orders you to slay an innocent child.
+The Flame uses Paladins to dish out divine justice, which can sometimes run contrary to mortal sensibilities and morality. Many Paladins justify this by choosing to believe they are but cogs in a larger machine, and their tasks feeds into a greater purpose, even when they do not understand the full picture.
+
+You as a Paladin must struggle with this on every quest. Do you kill an innocent child because The Flame demands it? How do you know if your actions are truly just, and that The Flame is a righteous god?
 
 #### The Cold Torment
 
-Every time a Paladin ignores The Flame, they lose a portion of their soul to The Frost. Over time, they will be rejected by The Flame permanently, and The Frost will take over and supernatural cold will plague their bodies which no physical warmth can alleviate. They must then live with this agony for the rest of their lives, and most choose suicide before their sanity frays from the ever-permeating Frost.
+The Frost is the anti-thesis of The Flame. Every time a Paladin ignores the commands of The Flame, a sliver of The Frost creeps into their soul. Over time, a supernatural cold will continue to grow that no physical warmth can alleviate. Those who turn their back to The Flame must suffer the cold until their dying days, or until their sanity frays from the torment.
+
+The threat of this punishment is what keeps most Paladins in the service of The Flame. So the question is, do you truly believe in your crusade, or are you just doing what The Flame demands just to avoid The Frost?
+
+## Creating a Paladin
+
+Follow these steps to create a Paladin:
+
+1. Choose a starting [[Profession]]
+2. Choose a [[Tragedy]]
+3. Choose an interim [[Profession]]
+4. Choose a [[Crime]]
+5. Choose a current [[Profession]]
+6. Choose a [[Redemption]]
+7. Choose a [[Divine Calling]]
+
+## Playing the game
+
+There are only a few rules that you need to learn in order to play the game as a Paladin.
+
+* [[Rolling dice and basic actions]]
+* [[Health, sanity and taint]]
+* [[Invoking blazings]]
+* [[Equipment and assets]]
+* [[Hearths and politics]]
 
 ## Callings
 
