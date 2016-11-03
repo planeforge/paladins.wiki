@@ -54,7 +54,7 @@ Choose a melee weapon. When you bellow the name of The Flame and brandish your w
 
 ### Meditative Healing
 
-
+When you meditate and conduct a ritual of healing (every paladin has their own personal, unique ritual) in a safe location, after 12 hours of meditation all diseases, ailments, poisons, toxins, radiation, open wounds and internal bleeding are healed, though you may still bear the scars and bruises of those injuries. Severed limbs do not grow back, and destroyed organs are gone forever, and any injuries that the paladin suffered before submitting to The Flame are left untouched.
 
 ### Sense Evil
 
