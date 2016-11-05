@@ -32,9 +32,13 @@ When you actively seek to figure out a person through observation, find hidden d
 
 ### Circumventing danger (Edge - Athletics)
 
+When you are confronted with an immediate danger and want to circumvent or avoid it by dodging out of the way, meeting it head on, or redirecting it away from yourself, pick a method best describing your approach and determine threat rating based on how hard is it to overcome the peril.
+
 * _On a failure_, the danger happens and you fail to avoid it
 * _On an exchange_, you must sacrifice something you care about to get to safety
 * _On a triumph_, you avoid the danger in style
+
+> This should cover any challenges that can be overcome with acrobatics, reflexes, dexterity, strength, or general athleticism. This does _not_ include things that require stamina or physical perseverance. 
 
 ### Conducting combat (Edge - Combat)
 
