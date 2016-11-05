@@ -50,6 +50,12 @@ When you engage a foe in deadly melee, shoot at a distant target, fight into a m
 
 > Worse position means a place where you don't want to be. Archers are forced into melee range, or melee fighters entering bad terrain or getting cut off their allies all counts as worse positions.
 
+### Endure hardship (Edge - Tenacity)
+
+* _On a failure_, your resolve or will breaks
+* _On an exchange_, you struggle but eventually overcome it
+* _On a triumph_, you take it like a champ
+
 ### Manipulating objects (Edge - Acumen)
 
 When you attempt to operate complex machinery, ride animals or drive vehicles, pick a method best describing your approach and determine threat rating based on the complexity (if inanimate) or compliancy (if animate) of the thing you're trying to use. The tougher the task, or the more specialised the skills required to operate it, the higher the threat rating.
