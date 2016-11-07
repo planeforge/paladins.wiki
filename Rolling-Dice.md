@@ -4,11 +4,11 @@ Roll dice to find out what happens when you initiate an action against something
 2. Narrator determines the threat rating: 1 (easy), 3 (normal) or 5 (hard) and the method best describing your approach
 3. You choose an edge that can apply to your situation, and spent points from it. Every 2 points add 1 edge die to your dice pool, up to a maximum of 3 edge dice
 4. Roll dice equal to method rating + edge dice (giving you 1 to 6 dice). Scores of 4 and above are _hits_, the rest are _misses_. Count the number of hits
-5. If no hits, its a _failure_
+5. If no hits, its a _disaster_
 6. If total hits are equal or lower than threat rating, its an _exchange_
 7. If total hits are more than threat rating, its a _triumph_
 
-**Failure** - on a failure, the action fails and you don't get what you ask for, and are put in a worse position than you started out on.
+**Disaster** - on a disaster, the action fails and you don't get what you ask for, and are put in a worse position than you started out on.
 
 **Exchange** - on an exchange, you succeed at a price. You get what you want, but must give up something you care about in exchange. 
 
