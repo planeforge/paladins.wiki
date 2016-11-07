@@ -60,13 +60,15 @@ When you press on against extreme weather, endure hunger and thirst, march on th
 
 ### Operate (Edge - Acumen)
 
-When you attempt to operate complex machinery, ride animals or drive vehicles, pick a method best describing your approach and determine threat rating based on the complexity (if inanimate) or compliancy (if animate) of the thing you're trying to use. The tougher the task, or the more specialised the skills required to operate it, the higher the threat rating.
+When you attempt to operate complex machinery, ride beasts or use vehicles, pick a method best describing your approach and determine threat rating based on the complexity (if inanimate) or compliancy (if animate) of the thing you're trying to use. The tougher the task, or the more specialised the skills required to operate it, the higher the threat rating.
 
 * _On a failure_, you fail to operate it and may have damaged it too
 * _On an exchange_, you get it to work, but you have a hard time controlling it
 * _On a triumph_, you get it to work exactly the way you want it to
 
-### Talk it out (Edge - Presence)
+### Talk (Edge - Presence)
+
+When you speak to somebody to get them to do something for you, change their current emotions or opinion, or plant ideas in their head, pick a method best describing your approach and determine threat rating based on your affinity with the target and the sensitivity of the topic at hand.
 
 * _On a failure_, your attempts at manipulating the person is detected and things get ugly
 * _On an exchange_, you get the person to help you, but now you owe somebody a favour
