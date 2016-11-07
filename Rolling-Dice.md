@@ -1,9 +1,9 @@
 Roll dice to find out what happens when you initiate an action against something (NPC, item or terrain) in a scene.
 
 1. Describe what you do and what you want to get
-2. Narrator determines the threat rating: 1 (easy), 3 (normal), 5 (hard) or 7 (impossible) and the method best describing your approach
-3. You choose an edge that can apply to your situation, and spent points from it. Every 2 points add 1 edge die to your dice pool, up to a maximum of 4 edge dice
-4. Roll dice equal to method rating + edge dice (giving you 1 to 8 dice). Scores of 4 and above are _hits_, the rest are _misses_. Count the number of hits
+2. Narrator determines the threat rating: 1 (easy), 3 (normal) or 5 (hard) and the method best describing your approach
+3. You choose an edge that can apply to your situation, and spent points from it. Every 2 points add 1 edge die to your dice pool, up to a maximum of 3 edge dice
+4. Roll dice equal to method rating + edge dice (giving you 1 to 6 dice). Scores of 4 and above are _hits_, the rest are _misses_. Count the number of hits
 5. If no hits, its a _failure_
 6. If total hits are equal or lower than threat rating, its an _exchange_
 7. If total hits are more than threat rating, its a _triumph_
