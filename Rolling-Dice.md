@@ -1,36 +1,20 @@
 You roll dice as a player, and you never roll dice as a Narrator. Dice is used to inject an element of fortune into the game. Good rolls lead to triumphant stories; bad rolls lead to disasters. Both are equally important in the grand scheme of things, for what is victory without adversity?
 
-## Action Rolls
+## Basic dice rolls
 
-An _action roll_ is a dice roll made when you need to see if an action you initiated succeeds. Describe what your hero does and what you expect to happen.
+There are 3 kinds of basic dice rolls: action roll, impact roll and open roll.
 
-The Narrator determines a **method** that best describes your approach, a **trait** that is appropriate for the task at hand, and decides on a **difficulty** rating (1, 2, or 3) to represent the opposition, risk or complexity of your action.
+### Action roll
 
-Roll dice equal to method rating (1 to 4), take the highest score and add it to your trait rating (-2 to +2) to get your **result**. If you rolled 3 or below, it's a **disaster**. If you rolled 4 to 6, it's an **exchange**. If you rolled 7 or more, it's a **victory**.
+When you initiate an action against a NPC, item, entity or terrain, describe what your hero does and what you expect to happen, then make an _action roll_:
 
-* **On a disaster** (3-), you fail and bad things happen to you or your allies
-* **On an exchange** (4~6), you succeed, but do so by paying a price
-* **On a victory** (7+), you succeed with style
+The Narrator determines a **method** best describing your approach, a **trait** appropriate for the task at hand, and rates the **situation** (desperate, normal, or commanding) to represent the opposition, risk or complexity of your action and circumstances.
 
-### Determining Difficulty
+Roll dice equal to method rating (1 to 4) and take the highest score and add it to your trait rating (-2 to +2) to get your **result**. If you rolled 3 or below, it's a **failure**. If you rolled 4 to 6, it's an **exchange**. If you rolled 7 or more, it's a **success**.
 
-There are 4 difficulty levels: 2 (easy), 4 (normal), 6 (hard) and 8 (punishing). 
-
-Use easy (2) when dealing with tasks that are not time-sensitive, have no or weak opposition, or are something that most people with a little training and time can perform with ease.
-
-> Example, taunting a wrathful enemy, kicking down a weak door, or fighting an unarmed or untrained foe.
-
-Use normal (4) when the task is achievable (albeit with a small chance of failure) for those trained in it, and nigh impossible for others.
-
-> Example, taunting a cautious enemy, kicking down a sturdy door, or fighting an armed foe.
-
-Use hard (6) where there is very little margin of error, where under stressful conditions even a trained person have a significant chance for failure.
-
-> Example, taunting a master manipulator, kicking down a reinforced door, or fighting an elite warrior.
-
-Use punishing (8) when dealing with tasks that requires a combination of absolute mastery of a skill and great fortune to succeed.
-
-> Example, taunting an emotionless monk, kicking down a concrete wall, or fighting an otherworldly demon.
+* **On a failure** (3-), the _situation_ worsens: commanding → normal, normal → desperate, and if you are already at desperate, you are **incapacitated** until the end of the scene.
+* **On an exchange** (4~6), you may improve the _situation_ by paying a price or making a sacrifice
+* **On a success** (7+), you improve the _situation_: desperate → normal, normal → commanding, and if you are already at a commanding situation, the target you are acting on is **neutralised**.
 
 ## Basic Actions
 
