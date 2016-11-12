@@ -4,11 +4,17 @@ You roll dice as a player, and you never roll dice as a Narrator. Dice is used t
 
 An _action roll_ is a dice roll made when you need to see if an action you initiated succeeds. Describe what your hero does and what you expect to happen.
 
-The Narrator determines a **method** that best describes your approach, and a **trait** appropriate for the task at hand. The Narrator also decides on the **difficulty** rating (between 1 and 5) to represent the opposition to your intent. _Example, you are chasing a thief through a crowded street. This calls the fast method and athletics trait. Due to the terrain and the thief's knowledge of the streets, the difficulty is set to 3: challenging._
+The Narrator determines a **method** that best describes your approach, and a **trait** appropriate for the task at hand. The Narrator also decides on the **difficulty** rating (between 1 and 5) to represent the opposition to your intent. 
 
-Roll a number of dice equal to your method rating (between 1 and 6 dice) and count those that rolled 4 and above (4+, or 4, 5, 6) as **hits**, and the rest as **misses**. _Example, you roll fast: at rank 3, you get 3 dice. You roll them and get 1, 3 and 4: that's 1 hit (4) and 2 misses (1 and 3)._
+> Example, you are chasing a thief through a crowded street. This calls the fast method and athletics trait. Due to the terrain and the thief's knowledge of the streets, the difficulty is set to 3: challenging.
 
-If you rolled all misses, it's a **disaster**. Add your hits to your trait ranking: if it is equal or lower than the difficulty, it's an **exchange**. If it is more than the difficulty, it's a **triumph**. _Example, you get 1 hit and add it to your athletic trait rank at 2, giving you a total of 3. That's equal to the difficulty (3, challenging), and thus you get an **exchange**._
+Roll a number of dice equal to your method rating (between 1 and 6 dice) and count those that rolled 4 and above (4+, or 4, 5, 6) as **hits**, and the rest as **misses**. 
+
+> Example, you roll fast: at rank 3, you get 3 dice. You roll them and get 1, 3 and 4: that's 1 hit (4) and 2 misses (1 and 3).
+
+If you rolled all misses, it's a **disaster**. Add your hits to your trait ranking: if it is equal or lower than the difficulty, it's an **exchange**. If it is more than the difficulty, it's a **triumph**. 
+
+> Example, you get 1 hit and add it to your athletic trait rank at 2, giving you a total of 3. That's equal to the difficulty (3, challenging), and thus you get an **exchange**.
 
 **Disaster** - on a disaster, the action fails and you don't get what you ask for, and are put in a worse position than you started out on.
 
