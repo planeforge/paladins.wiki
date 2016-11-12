@@ -4,24 +4,21 @@ You roll dice as a player, and you never roll dice as a Narrator. Dice is used t
 
 When you initiate an action against a NPC, item, entity or terrain, describe what your hero does and what you expect to happen, then make an _action roll_:
 
-The Narrator determines a **method** best describing your approach, a **trait** appropriate for the task at hand, and rates the **situation** (desperate, normal, or commanding) to represent the opposition, risk or complexity of your action and circumstances.
+The Narrator determines a **method** best describing your approach, a **trait** appropriate for the task at hand, and determines if you are **disadvantaged** or **advantaged** compared to the opposition.
 
 Roll dice equal to method rating (1 to 4) and take the highest score and add it to your trait rating (-2 to +2) to get your **result**. If you rolled 3 or below, it's a **failure**. If you rolled 4 to 6, it's an **exchange**. If you rolled 7 or more, it's a **success**.
 
-Check the situation: if _desperate_, downgrade success → exchange. If _commanding_, upgrade failure → exchange.
-
-* **If desperate**, downgrade _success_ → _exchange_
-* **If commanding**, upgrade _failure_ → _exchange_
+If you are _advantaged_ and rolled a _failure_, turn it into an _exchange_. If you are _disadvantaged_ and rolled a _success_, turn it into an _exchange_.
 
 Determine how to move the story forwards depending on the final result of the roll:
 
 * **On a failure** (3-), your action fails
-* **On an exchange** (4~6), your action succeeds only if you sacrifice something you care about
+* **On an exchange** (4~6), you succeed but must sacrifice something you care about
 * **On a success** (7+), you succeed with style
 
 > Unlike most roleplaying games, you never roll dice for "passive" checks, such as noticing traps, ambushes, pickpockets, lies and so forth. If you are not actively searching for it and you don't have a skill that explicitly allows passive detection of the threat, you automatically fail to notice it.
 
-## Basic Actions
+## Traits
 
 There are in general 6 basic actions you can perform that leads to a dice roll. Each action is tied to an edge: this is the recommended edge that you can use when performing this action.
 
