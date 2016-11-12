@@ -8,13 +8,9 @@ The Narrator determines a **method** best describing your approach, a **trait** 
 
 Roll dice equal to method rating (1 to 4) and take the highest score and add it to your trait rating (-2 to +2) to get your **result**. If you rolled 3 or below, it's a **failure**. If you rolled 4 to 6, it's an **exchange**. If you rolled 7 or more, it's a **success**.
 
-If you are _advantaged_ and rolled a _failure_, turn it into an _exchange_. If you are _disadvantaged_ and rolled a _success_, turn it into an _exchange_.
-
-Determine how to move the story forwards depending on the final result of the roll:
-
-* **On a failure** (3-), your action fails
-* **On an exchange** (4~6), you succeed but must sacrifice something you care about
-* **On a success** (7+), you succeed with style
+* **On a failure** (3-), if you are _advantaged_, upgrade this to an exchange. Otherwise, you fail and suffer the consequences.
+* **On an exchange** (4~6), you succeed but must sacrifice something you care about.
+* **On a success** (7+), if you are _disadvantaged_, downgrade this to an exchange. Otherwise, you succeed with style.
 
 > Unlike most roleplaying games, you never roll dice for "passive" checks, such as noticing traps, ambushes, pickpockets, lies and so forth. If you are not actively searching for it and you don't have a skill that explicitly allows passive detection of the threat, you automatically fail to notice it.
 
