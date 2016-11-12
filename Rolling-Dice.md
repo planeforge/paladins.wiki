@@ -2,10 +2,6 @@ You roll dice as a player, and you never roll dice as a Narrator. Dice is used t
 
 ## Basic dice rolls
 
-There are 3 kinds of basic dice rolls: action roll, impact roll and open roll.
-
-### Action roll
-
 When you initiate an action against a NPC, item, entity or terrain, describe what your hero does and what you expect to happen, then make an _action roll_:
 
 The Narrator determines a **method** best describing your approach, a **trait** appropriate for the task at hand, and rates the **situation** (desperate, normal, or commanding) to represent the opposition, risk or complexity of your action and circumstances.
