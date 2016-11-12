@@ -12,7 +12,12 @@ The Narrator determines a **method** best describing your approach, a **trait** 
 
 Roll dice equal to method rating (1 to 4) and take the highest score and add it to your trait rating (-2 to +2) to get your **result**. If you rolled 3 or below, it's a **failure**. If you rolled 4 to 6, it's an **exchange**. If you rolled 7 or more, it's a **success**.
 
-Finally, check the situation: if _desperate_, downgrade success → exchange. If _commanding_, upgrade failure → exchange.
+Check the situation: if _desperate_, downgrade success → exchange. If _commanding_, upgrade failure → exchange.
+
+* **If desperate**, downgrade _success_ → _exchange_
+* **If commanding**, upgrade _failure_ → _exchange_
+
+Determine how to move the story forwards depending on the final result of the roll:
 
 * **On a failure** (3-), your action fails
 * **On an exchange** (4~6), your action succeeds only if you sacrifice something you care about
