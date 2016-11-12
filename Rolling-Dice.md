@@ -16,11 +16,11 @@ If you rolled all misses, it's a **disaster**. Add your hits to your trait ranki
 
 > Example, you get 1 hit and add it to your athletic trait rank at 2, giving you a total of 3. That's less than the difficulty (4, normal), giving you a result of **exchange**.
 
-**Disaster** - you fail, and something really bad happens to you or your allies. 
+**Disaster** - you fail, and something really bad happens to you or your allies. _Take stress_ equal to the difficulty.
 
-**Exchange** - you succeed at a price: you get what you want, but must sacrifice something in return.
+**Exchange** - you succeed at a price: you get what you want, but must sacrifice something in return. _Take stress_ equal to the difficulty, and _deal damage_ equal to your total hits.
 
-**Triumph** - you succeed with style, with no negative consequences.
+**Triumph** - you succeed with style, with no negative consequences. _Deal damage_ equal to your total hits.
 
 ### Determining Difficulty
 
