@@ -12,9 +12,11 @@ The Narrator determines a **method** best describing your approach, a **trait** 
 
 Roll dice equal to method rating (1 to 4) and take the highest score and add it to your trait rating (-2 to +2) to get your **result**. If you rolled 3 or below, it's a **failure**. If you rolled 4 to 6, it's an **exchange**. If you rolled 7 or more, it's a **success**.
 
-* **On a failure** (3-), the _situation_ worsens: commanding → normal, normal → desperate, and if you are already at desperate, you are **incapacitated** until the end of the scene.
-* **On an exchange** (4~6), you may improve the _situation_ by paying a price or making a sacrifice
-* **On a success** (7+), you improve the _situation_: desperate → normal, normal → commanding, and if you are already at a commanding situation, the target you are acting on is **neutralised**.
+Finally, check the situation: if _desperate_, downgrade success → exchange. If _commanding_, upgrade failure → exchange.
+
+* **On a failure** (3-), your action fails
+* **On an exchange** (4~6), your action succeeds only if you sacrifice something you care about
+* **On a success** (7+), you succeed with style
 
 ## Basic Actions
 
