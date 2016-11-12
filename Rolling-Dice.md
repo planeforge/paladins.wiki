@@ -18,23 +18,29 @@ Roll dice equal to method rating (1 to 4) and take the highest score and add it 
 
 ### Methods
 
-Every hero has 4 methods: 
+Every hero has 4 methods: fast, loud, steady and subtle. Each are rated from 1 to 4.
 
-* **Fast** - rely on speed to overwhelm the opposition
+* **Fast** - rely on speed or precision to conquer adversity
 * **Loud** - draw attention, go flashy, brute force or be straightforward
-* **Steady** - precision or attrition is the game
+* **Steady** - slow it down or tire the opposition out
 * **Subtle** - avoid attracting any attention
 
 ### Traits
 
-Every hero has 4 traits: combat, insight, presence and tenacity. These are rated from -2 to +2.
+Every hero has 5 traits: combat, insight, presence and tenacity. Each are rated from -2 to +2.
 
+* **Agility** - measures your coordination, dexterity, reflexes and general speed.
 * **Combat** - measures your fighting capabilities, be it unarmed, melee or ranged combat.
 * **Insight** - measures your intellectual acumen, critical thinking and general wisdom.
 * **Presence** - measures your general charm, empathy, and personal magnetism.
 * **Tenacity** - measures your physical stamina and mental resolve against adversity.
 
+### Tracks
 
+Every hero has 3 tracks: wounds, stress and zeal. Each are rated from 0 to 12.
+
+* **Wounds** - every time you receive physical harm your wound track increases.
+* **Stress** - every time you fail in 
 
 ## Common actions
 
