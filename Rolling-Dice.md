@@ -4,9 +4,9 @@ You roll dice as a player, and you never roll dice as a Narrator. Dice is used t
 
 An _action roll_ is a dice roll made when you need to see if an action you initiated succeeds. Describe what your hero does and what you expect to happen.
 
-The Narrator determines a **method** that best describes your approach, and a **trait** appropriate for the task at hand. The Narrator also decides on the **difficulty** rating (between 1 and 5) to represent the opposition to your intent. 
+The Narrator determines a **method** that best describes your approach, and a **trait** appropriate for the task at hand. The Narrator also decides on the **difficulty** rating (2, 4, 6 or 8) to represent the opposition to your intent. 
 
-> Example, you are chasing a thief through a crowded street. This calls the fast method and athletics trait. Due to the terrain and the thief's knowledge of the streets, the difficulty is set to 3: challenging.
+> Example, you are chasing a thief through a crowded street. This calls the fast method and athletics trait. Due to the terrain and the thief's knowledge of the streets, the difficulty is set to 4: normal.
 
 Roll a number of dice equal to your method rating (between 1 and 6 dice) and count those that rolled 4 and above (4+, or 4, 5, 6) as **hits**, and the rest as **misses**. 
 
@@ -14,19 +14,37 @@ Roll a number of dice equal to your method rating (between 1 and 6 dice) and cou
 
 If you rolled all misses, it's a **disaster**. Add your hits to your trait ranking: if it is equal or lower than the difficulty, it's an **exchange**. If it is more than the difficulty, it's a **triumph**. 
 
-> Example, you get 1 hit and add it to your athletic trait rank at 2, giving you a total of 3. That's equal to the difficulty (3, challenging), and thus you get an **exchange**.
+> Example, you get 1 hit and add it to your athletic trait rank at 2, giving you a total of 3. That's less than the difficulty (4, normal), giving you a result of **exchange**.
 
-**Disaster** - on a disaster, the action fails and you don't get what you ask for, and are put in a worse position than you started out on.
+**Disaster** - you fail, and something really bad happens to you or your allies. 
 
-**Exchange** - on an exchange, you succeed at a price. You get what you want, but must give up something you care about in exchange. 
+**Exchange** - you succeed at a price: you get what you want, but must sacrifice something in return.
 
-**Triumph** - on a triumph, you succeed with no negative consequences. Usually this also means you get some form of bonus moving forward, or you get more than expected.
+**Triumph** - you succeed with style, with no negative consequences.
+
+### Determining Difficulty
+
+There are 4 difficulty levels: 2 (easy), 4 (normal), 6 (hard) and 8 (punishing). 
+
+Use easy (2) when dealing with tasks that are not time-sensitive, have no or weak opposition, or are something that most people with a little training and time can perform with ease.
+
+> Example, taunting a wrathful enemy, kicking down a weak door, or fighting an unarmed or untrained foe.
+
+Use normal (4) when the task is achievable (albeit with a small chance of failure) for those trained in it, and nigh impossible for others.
+
+> Example, taunting a cautious enemy, kicking down a sturdy door, or fighting an armed foe.
+
+Use hard (6) where there is very little margin of error, where under stressful conditions even a trained person have a significant chance for failure.
+
+> Example, taunting a master manipulator, kicking down a reinforced door, or fighting an elite warrior.
+
+Use punishing (8) when dealing with tasks that requires a combination of absolute mastery of a skill and great fortune to succeed.
+
+> Example, taunting an emotionless monk, kicking down a concrete wall, or fighting an otherworldly demon.
 
 ## Basic Actions
 
 There are in general 6 basic actions you can perform that leads to a dice roll. Each action is tied to an edge: this is the recommended edge that you can use when performing this action.
-
-> In most RPGs you have _passive checks_, where you roll dice to see if you manage to detect a danger before it happens, or notice things without actively searching for it. In this game, there are no passive checks: you must either be actively looking for it, or you automatically fail to notice it.
 
 ### Circumvent
 
