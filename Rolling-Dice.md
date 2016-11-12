@@ -14,16 +14,41 @@ Roll dice equal to method rating (1 to 4) and take the highest score and add it 
 
 > Unlike most roleplaying games, you never roll dice for "passive" checks, such as noticing traps, ambushes, pickpockets, lies and so forth. If you are not actively searching for it and you don't have a skill that explicitly allows passive detection of the threat, you automatically fail to notice it.
 
-## Traits
+## Stats
+
+### Methods
+
+Every hero has 4 methods: 
+
+* **Fast** - rely on speed to overwhelm the opposition
+* **Loud** - draw attention, go flashy, brute force or be straightforward
+* **Steady** - precision or attrition is the game
+* **Subtle** - avoid attracting any attention
+
+### Traits
+
+Every hero has 4 traits: combat, insight, presence and tenacity. These are rated from -2 to +2.
+
+* **Combat** - measures your fighting capabilities, be it unarmed, melee or ranged combat.
+* **Insight** - measures your intellectual acumen, critical thinking and general wisdom.
+* **Presence** - measures your general charm, empathy, and personal magnetism.
+* **Tenacity** - measures your physical stamina and mental resolve against adversity.
+
+
+
+## Common actions
 
 There are in general 6 basic actions you can perform that leads to a dice roll. Each action is tied to an edge: this is the recommended edge that you can use when performing this action.
+
+* **Tough it out** (tenacity) - 
+
 
 ### Circumvent
 
 When you are confronted with an immediate danger and want to circumvent or avoid it by dodging out of the way, meeting it head on, or redirecting it away from yourself, roll **Athletics** with an appropriate method.
 
-* _On a failure_, the danger happens and you fail to avoid it
-* _On an exchange_, you must sacrifice something to overcome the peril
+* _On a failure_, 
+* _On an exchange_, you avoid the danger, but choose 
 * _On a success_, you circumvent the peril with style
 
 > This should cover any challenges that can be overcome with acrobatics, reflexes, dexterity, strength, or general athleticism. This does _not_ include things that require stamina or physical perseverance: that goes under _Endure_
