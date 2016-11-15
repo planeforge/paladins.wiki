@@ -6,11 +6,11 @@ When you initiate an action against a NPC, item, entity or terrain, describe wha
 
 The Narrator determines a **method** best describing your approach, a **trait** appropriate for the task at hand, and determines if you are **disadvantaged** or **advantaged** compared to the opposition.
 
-Roll dice equal to method rating (1 to 4) and take the highest score and add it to your trait rating (-2 to +2) to get your **result**. If you rolled 3 or below, it's a **failure**. If you rolled 4 to 6, it's an **exchange**. If you rolled 7 or more, it's a **success**.
+Roll dice equal to method rating (1 to 4) and take the highest score and add it to your trait rating (-2 to +2) to get your **result**. If your result is...
 
-* **On a failure** (3-), if you are _advantaged_, upgrade this to an exchange. Otherwise, you fail and suffer the consequences.
-* **On an exchange** (4~6), you succeed but must sacrifice something you care about.
-* **On a success** (7+), if you are _disadvantaged_, downgrade this to an exchange. Otherwise, you succeed with style.
+* **3 or less** (3-), if you are _advantaged_, upgrade this to a _4~6_. Otherwise, you fail and suffer the consequences.
+* **4 to 6** (4~6), you succeed but must sacrifice something you care about.
+* **7 or more** (7+), if you are _disadvantaged_, downgrade this to a _4~6_. Otherwise, you succeed with style.
 
 > Unlike most roleplaying games, you never roll dice for "passive" checks, such as noticing traps, ambushes, pickpockets, lies and so forth. If you are not actively searching for it and you don't have a skill that explicitly allows passive detection of the threat, you automatically fail to notice it.
 
@@ -18,22 +18,20 @@ Roll dice equal to method rating (1 to 4) and take the highest score and add it 
 
 ### Methods
 
-Every hero has 4 methods: fast, loud, steady and subtle. Each are rated from 1 to 4.
+Every hero has 4 methods, each rated from 1 to 4:
 
-* **Fast** - rely on speed or precision to conquer adversity
-* **Loud** - draw attention, go flashy, brute force or be straightforward
-* **Steady** - slow it down or tire the opposition out
-* **Subtle** - avoid attracting any attention
+* **Fast** - use speedy, confusing, and overwhelming approaches
+* **Hard** - use flashy, blunt, and direct approaches
+* **Soft** - use subtlety, silence, and indirect approaches
+* **Slow** - use precision, attrition, and cautious approaches
 
 ### Traits
 
-Every hero has 5 traits: combat, insight, presence and tenacity. Each are rated from -2 to +2.
+Every hero has 3 traits, each rated from -2 to +2:
 
-* **Agility** - measures your coordination, dexterity, reflexes and general speed.
-* **Combat** - measures your fighting capabilities, be it unarmed, melee or ranged combat.
-* **Insight** - measures your intellectual acumen, critical thinking and general wisdom.
-* **Presence** - measures your general charm, empathy, and personal magnetism.
-* **Tenacity** - measures your physical stamina and mental resolve against adversity.
+* **Fight** - escalate situations, inflict harm, mitigate harm or endure perils
+* **Talk** - persuade or seduce, figure out a person, question somebody, or call in a favour
+* **Think** - figure out a solution, operate a device, notice danger, comprehend something
 
 ### Tracks
 
