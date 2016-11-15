@@ -6,11 +6,11 @@ When you initiate an action against a NPC, item, entity or terrain, describe wha
 
 The Narrator determines a **method** best describing your approach, a **trait** appropriate for the task at hand, and determines if you are **disadvantaged** or **advantaged** compared to the opposition.
 
-Roll dice equal to method rating (1 to 4) and take the highest score and add it to your trait rating (-2 to +2) to get your **result**. If your result is...
+Roll dice equal to method rating (1 to 4) and take the highest score and add it to your trait rating (-2 to +2) to get your **result**. If your _result_ is:
 
-* **3 or less** (3-), if you are _advantaged_, upgrade this to a _4~6_. Otherwise, you fail and suffer the consequences.
-* **4 to 6** (4~6), you succeed but must sacrifice something you care about.
-* **7 or more** (7+), if you are _disadvantaged_, downgrade this to a _4~6_. Otherwise, you succeed with style.
+* **3 or less** (3-), you **fail**, and must pay a **cost**. If you are _advantaged_, upgrade this to a _4~6_.
+* **4 to 6** (4~6), you **succeed** but must pay a **cost**.
+* **7 or more** (7+), you **succeed**. If you are _disadvantaged_, downgrade this to a _4~6_.
 
 > Unlike most roleplaying games, you never roll dice for "passive" checks, such as noticing traps, ambushes, pickpockets, lies and so forth. If you are not actively searching for it and you don't have a skill that explicitly allows passive detection of the threat, you automatically fail to notice it.
 
