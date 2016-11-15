@@ -44,8 +44,13 @@ Every hero has 3 tracks: wounds, stress and zeal. Each are rated from 0 to 12.
 
 There are in general 6 basic actions you can perform that leads to a dice roll. Each action is tied to an edge: this is the recommended edge that you can use when performing this action.
 
-* **Tough it out** (tenacity) - 
+### Roll + Fight
 
+* _Escalate a situation_ - at any time, you can sow chaos into a situation and escalate it into violence, or instigate people into rash or tactically unsound actions.
+
+* _Inflict harm_ - at any time, you can inflict harm on a person, item, furniture, or terrain.
+
+* _Mitigate harm_ - at any time, when confronted with the chance of receiving harm, you can attempt to mitigate it by dodging out of the way, parrying it, or out-maneuver it.
 
 ### Circumvent
 
