@@ -52,6 +52,8 @@ There are in general 6 basic actions you can perform that leads to a dice roll. 
 
 * _Mitigate harm_ - at any time, when confronted with the chance of receiving harm, you can attempt to mitigate it by dodging out of the way, parrying it, or out-maneuver it.
 
+* _Overcome or endure peril_ - at any time, when confronted with the chance of succumbing to the elements, ailments, poison, disease or fear, you can attempt to overcome it by steeling your nerves and tough it out.
+
 ### Circumvent
 
 When you are confronted with an immediate danger and want to circumvent or avoid it by dodging out of the way, meeting it head on, or redirecting it away from yourself, roll **Athletics** with an appropriate method.
